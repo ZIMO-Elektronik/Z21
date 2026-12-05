@@ -432,11 +432,13 @@ private:
           loco_addr, 0b1111u << 9u, static_cast<uint32_t>(state << 9u));
       case DB0::LAN_X_SET_LOCO_FUNCTION_GROUP_4:
         return this->locoFunction(
-          loco_addr, 0b1111u << 13u, static_cast<uint32_t>(state << 13u));
+          loco_addr, 0b1111'1111u << 13u, static_cast<uint32_t>(state << 13u));
       case DB0::LAN_X_SET_LOCO_FUNCTION_GROUP_5:
         return this->locoFunction(
-          loco_addr, 0b1111u << 21u, static_cast<uint32_t>(state << 21u));
-      case DB0::LAN_X_SET_LOCO_FUNCTION_GROUP_6: break;
+          loco_addr, 0b1111'1111u << 21u, static_cast<uint32_t>(state << 21u));
+      case DB0::LAN_X_SET_LOCO_FUNCTION_GROUP_6:
+        return this->locoFunction(
+          loco_addr, 0b0111u << 29u, static_cast<uint32_t>(state << 29u));
       case DB0::LAN_X_SET_LOCO_FUNCTION_GROUP_7: break;
       case DB0::LAN_X_SET_LOCO_FUNCTION_GROUP_8: break;
       case DB0::LAN_X_SET_LOCO_FUNCTION_GROUP_9: break;
