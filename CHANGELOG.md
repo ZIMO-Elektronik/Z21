@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.4
+- Bugfix `LAN_X_SET_LOCO_FUNCTION_GROUP` mask for groups 4-6 ([#41](https://github.com/ZIMO-Elektronik/Z21/issues/41))
+
 ## 0.4.3
 - Bugfix allow 9 byte packets for `LAN_X_GET_TURNOUT_INFO` ([#40](https://github.com/ZIMO-Elektronik/Z21/pull/40))
 
